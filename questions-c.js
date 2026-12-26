@@ -56,7 +56,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "If the collision was with an unattended vehicle or other property: stop and remain at the scene, take reasonable steps to notify the owner, and if the owner cannot be located, call a law enforcement agency.",
-  ref: "Ch. 8, p. 59" },
+  ref: "Ch. 8, p. 58" },
 { cat: "Emergencies",
   q: "After an accident, the BMV asks you for proof of financial responsibility. What must happen?",
   options: [
@@ -67,7 +67,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "After an accident, upon request from the BMV, you must provide proof of financial responsibility: your insurance provider must electronically file a Certificate of Compliance.",
-  ref: "Ch. 8, p. 59" },
+  ref: "Ch. 8, p. 58" },
 /* ---------- VEHICLE IN WATER ---------- */
 { cat: "Emergencies",
   q: "Your vehicle plunges into water. Why should you NOT try to open a door?",
@@ -79,7 +79,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "A vehicle that plunges into water will usually float several minutes before sinking, allowing escape through an open window while still on the surface.",
-  ref: "Ch. 8, p. 60" },
+  ref: "Ch. 8, p. 59" },
 { cat: "Emergencies",
   q: "After escaping a vehicle in water, what should you do?",
   options: [
@@ -90,7 +90,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Remove your seat belt, open a window, get children out and move passengers to the front seats, exit the vehicle, and move to the roof.",
-  ref: "Ch. 8, p. 60" },
+  ref: "Ch. 8, p. 59" },
 /* ---------- ROADSIDE EMERGENCIES ---------- */
 { cat: "Emergencies",
   q: "You have a roadside emergency on a hill or curve. Where do you place your reflective triangle?",
@@ -114,7 +114,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Also: do not hide a second set of keys in or around the vehicle, park with front wheels turned sharply to the right with the emergency brake applied, and never leave a vehicle unattended with the engine running.",
-  ref: "Ch. 8, p. 61" },
+  ref: "Ch. 8, p. 60" },
 /* ---------- TRAFFIC STOPS ---------- */
 { cat: "Emergencies",
   q: "You see police lights behind you. How do you acknowledge the officer?",
@@ -126,7 +126,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Failing to acknowledge may make an officer think you are avoiding yielding or are impaired.",
-  ref: "Ch. 8, p. 61" },
+  ref: "Ch. 8, p. 60" },
 { cat: "Emergencies",
   q: "Where should you pull over for a traffic stop?",
   options: [
@@ -148,7 +148,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Stop in a well-lit area when possible and pull as far off the roadway as possible. At night, turn on the vehicle's interior light.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "You cannot find a safe place to pull over right away. What should you do?",
   options: [
@@ -159,7 +159,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Slow down and turn on hazard lights to show you acknowledge the officer and are looking for a safe place.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "During a traffic stop, where should your hands be?",
   options: [
@@ -170,7 +170,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Keep your hands on the steering wheel and keep passengers' hands visible on their laps so the officer can see everyone's hands.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "Your windows are tinted and an officer pulls you over. What should you do?",
   options: [
@@ -181,7 +181,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "If windows are tinted, roll them all down after stopping and before the officer makes contact.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "The officer asks for your registration, which is in the glove box. What should you do?",
   options: [
@@ -192,7 +192,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "If documents are in the glove box, under the seat, or on a cell phone, first inform the officer before reaching to retrieve them.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "You receive a ticket and the officer asks you to sign it. What does your signature mean?",
   options: [
@@ -202,8 +202,8 @@ QUESTIONS = QUESTIONS.concat([
     "Nothing at all"
   ],
   answer: 0,
-  why: "Do not debate or argue with the officer, do not refuse to sign, do not be uncooperative, and do not resist arrest.",
-  ref: "Ch. 8, p. 62" },
+  why: "Signing a ticket is not an admission of the driver's guilt, but only an acknowledgment of receiving the ticket.",
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "If you are suspected of drunk driving and refuse breath, urine, blood, or performance tests, what can happen?",
   options: [
@@ -214,7 +214,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Refusal to submit to breath, urine, blood, or performance tests when suspected of drunk driving can result in the loss of driving privileges.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 { cat: "Emergencies",
   q: "During a traffic stop, you may ask the officer for what?",
   options: [
@@ -225,7 +225,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Officers must provide their names and badge numbers upon request. Complaints can be filed with the agency's internal affairs division or civilian complaint board.",
-  ref: "Ch. 8, p. 62" },
+  ref: "Ch. 8, p. 61" },
 /* ---------- CARBON MONOXIDE ---------- */
 { cat: "Emergencies",
   q: "Which of these are symptoms of carbon monoxide poisoning?",
@@ -306,7 +306,7 @@ QUESTIONS = QUESTIONS.concat([
   why: "Improper motorcycle headgear and improper motorcycle passenger are each worth 4 points.",
   ref: "Ch. 5, p. 21" },
 { cat: "Rules & Penalties",
-  q: "How many points is an improper U-turn worth?",
+  q: "How many points is a violation for using a hand-held device worth?",
   options: [
     "8 points",
     "2 points",
@@ -314,7 +314,7 @@ QUESTIONS = QUESTIONS.concat([
     "6 points"
   ],
   answer: 2,
-  why: "An improper U-turn is worth 4 points, as are unsafe lane movement and disregarding a stop or yield sign.",
+  why: "A violation for using a hand-held device is worth 4 points, as are unsafe lane movement and disregarding a stop or yield sign.",
   ref: "Ch. 5, p. 21" },
 { cat: "Rules & Penalties",
   q: "Unsafe lane movement is worth how many points?",
@@ -382,7 +382,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A motorist who fails a chemical test faces a 180-day suspension. Refusing the test brings a one-year suspension.",
-  ref: "Ch. 5, p. 23" },
+  ref: "Ch. 5, p. 24" },
 { cat: "Rules & Penalties",
   q: "You refuse to submit to a chemical test. How long is the suspension of your driving privileges?",
   options: [
@@ -393,7 +393,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "A motorist who refuses a chemical test faces a one-year suspension. With a previous OWI conviction, refusing brings a two-year suspension.",
-  ref: "Ch. 5, p. 23" },
+  ref: "Ch. 5, p. 24" },
 /* ---------- DRIVER SAFETY PROGRAM ---------- */
 { cat: "Rules & Penalties",
   q: "You are 21 or older and have been convicted of two traffic offenses within 12 months. What may the BMV require?",
@@ -405,7 +405,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "The BMV may require drivers 21 and older convicted of two or more traffic offenses within a 12-month period to complete a DSP course.",
-  ref: "Ch. 5, p. 22" },
+  ref: "Ch. 5, p. 21" },
 { cat: "Rules & Penalties",
   q: "The BMV requires you to complete a Driver Safety Program course and mails you notice. What happens if you do not finish within 90 days?",
   options: [
@@ -416,17 +416,17 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Failure to complete a required DSP course within 90 days of the BMV's mailed notice results in suspension of driving privileges.",
-  ref: "Ch. 5, p. 22" },
+  ref: "Ch. 5, p. 21" },
 { cat: "Rules & Penalties",
-  q: "What is the maximum fee for a BMV-approved Driver Safety Program course?",
+  q: "After you complete a BMV-approved Driver Safety Program course, how long should you allow for the results to be processed by the BMV?",
   options: [
-    "$25",
-    "$100",
-    "$200",
-    "$55"
+    "7 to 10 business days",
+    "1 business day",
+    "30 days",
+    "90 days"
   ],
-  answer: 3,
-  why: "The maximum fee for any BMV-approved DSP is $55, and completion results take 7 to 10 business days to process.",
+  answer: 0,
+  why: "Allow 7 to 10 business days for completion results to be processed by the BMV.",
   ref: "Ch. 5, p. 22" },
 /* ---------- INSURANCE ---------- */
 { cat: "Rules & Penalties",
@@ -441,15 +441,15 @@ QUESTIONS = QUESTIONS.concat([
   why: "A Certificate of Compliance must be received electronically and processed by the BMV within 90 days of the mailing, or driving privileges will be suspended.",
   ref: "Ch. 5, p. 22" },
 { cat: "Rules & Penalties",
-  q: "After a first no-insurance suspension, how long must an SR22 stay on file with the BMV?",
+  q: "What happens if the BMV receives an SR26 (cancellation of SR22 insurance) during the 180-day stay of a no-insurance suspension?",
   options: [
-    "One year",
-    "Five years",
-    "Three years",
-    "Ten years"
+    "The stay is removed and the suspension goes back to active status",
+    "Nothing happens",
+    "The suspension is terminated",
+    "The reinstatement fee is waived"
   ],
-  answer: 2,
-  why: "An SR22 must be maintained for three years after a first or second no-insurance suspension, or five years after a third and subsequent suspension.",
+  answer: 0,
+  why: "If the BMV receives an SR26 during the 180-day stay for an indefinite no-insurance suspension, Indiana law requires the BMV to remove the stay and place the suspension back into an active status.",
   ref: "Ch. 5, p. 23" },
 { cat: "Rules & Penalties",
   q: "What is the reinstatement fee for a third no-insurance suspension?",
@@ -473,7 +473,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Failing to appear in court or not paying tickets after judgment can lead to indefinite suspension, ending only when the court notifies the BMV.",
-  ref: "Ch. 5, p. 24" },
+  ref: "Ch. 5, p. 23" },
 { cat: "Rules & Penalties",
   q: "A payment you made to the BMV is dishonored. What happens to your driving privileges?",
   options: [
@@ -507,7 +507,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "HTV Section A: two major offenses resulting in injury or death within a 10-year period brings a 10-year suspension.",
-  ref: "Ch. 5, p. 24" },
+  ref: "Ch. 5, p. 25" },
 { cat: "Rules & Penalties",
   q: "Two judgments within 10 years for OWI resulting in death bring what penalty?",
   options: [
@@ -518,7 +518,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Two judgments within a 10-year period for OWI resulting in death result in a lifetime suspension of driving privileges.",
-  ref: "Ch. 5, p. 24" },
+  ref: "Ch. 5, p. 25" },
 { cat: "Rules & Penalties",
   q: "HTV Section C covers 10 or more traffic violations in 10 years with one major offense. What is the suspension?",
   options: [
@@ -529,7 +529,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "HTV Section C: 10 or more traffic violations in a 10-year period, one of which is a major offense, brings a 5-year suspension.",
-  ref: "Ch. 5, p. 25" },
+  ref: "Ch. 5, p. 26" },
 { cat: "Rules & Penalties",
   q: "A court grants you specialized driving privileges. What must you do?",
   options: [
@@ -540,30 +540,30 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "A person granted specialized driving privileges must maintain an effective SR22, carry the court order in the vehicle, produce it on request, and carry a validly issued credential.",
-  ref: "Ch. 5, p. 25" },
+  ref: "Ch. 5, p. 26" },
 /* ---------- THE KNOWLEDGE EXAM ITSELF ---------- */
 { cat: "Rules & Penalties",
-  q: "The operator's knowledge exam has 16 signs and 34 questions. How many can you miss and still pass?",
+  q: "On the actual knowledge exam, what score must you get on each component to pass?",
   options: [
-    "Eight signs and twelve questions",
-    "Four signs and ten questions",
-    "You cannot miss any",
-    "Only two signs and six questions"
+    "80 percent or higher correct on each component",
+    "100 percent on signs and 50 percent on rules",
+    "70 percent overall",
+    "90 percent or higher on each component"
   ],
-  answer: 3,
-  why: "You can miss only two signs and six questions in order to pass the operator's knowledge exam.",
+  answer: 0,
+  why: "On the actual knowledge examination, you must have 80 percent or higher correct on each component to pass the exam.",
   ref: "Ch. 9, p. 63" },
 { cat: "Rules & Penalties",
   q: "You fail the knowledge exam. When can you try again?",
   options: [
-    "Not until the next day",
+    "Not until the next business day",
     "Later the same day",
     "After two months",
     "After 14 days"
   ],
   answer: 0,
-  why: "If you fail the knowledge exam, you must wait until the next day to attempt it again.",
-  ref: "Ch. 9, p. 63" },
+  why: "If you fail the knowledge exam, you must wait until the next business day to retake it.",
+  ref: "Ch. 1, p. 5" },
 { cat: "Rules & Penalties",
   q: "The for-hire endorsement exam has 25 questions. How many can you miss and still pass?",
   options: [
@@ -574,7 +574,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "On the for-hire endorsement exam (and the Motor Driven Cycle Class B exam), you can miss no more than five of the 25 questions.",
-  ref: "Ch. 9, p. 63" },
+  ref: "Ch. 9, p. 66" },
 /* ---------- PROBATIONARY LICENSE RULES ---------- */
 { cat: "Rules & Penalties",
   q: "You are under 21 when you get your Indiana driver's license. How long is it probationary?",
@@ -586,7 +586,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "If you are younger than 21 when you obtain a driver's license, it is probationary until you turn 21. It is valid until you are 21 years and 30 days old, and you may not renew it until you are 21 years and one day old.",
-  ref: "Ch. 1, p. 9" },
+  ref: "Ch. 1, p. 10" },
 { cat: "Rules & Penalties",
   q: "During the first 180 days with a probationary license, when may you NOT drive?",
   options: [
@@ -597,7 +597,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "For the first 180 days, a probationary driver may not drive between 10 p.m. and 5 a.m.",
-  ref: "Ch. 1, p. 9" },
+  ref: "Ch. 1, p. 10" },
 { cat: "Rules & Penalties",
   q: "During the first 180 days of a probationary license, who may ride as your passenger?",
   options: [
@@ -608,7 +608,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "During the first 180 days you may not drive with passengers unless a licensed individual age 25 or older is in the front passenger seat, your licensed spouse age 21 or older is present, or a licensed driver training instructor is present. Exception: you may drive with your child, stepchild, sibling, step or half-sibling, or spouse without another accompanying individual.",
-  ref: "Ch. 1, p. 9" },
+  ref: "Ch. 1, p. 10" },
 { cat: "Rules & Penalties",
   q: "After the first 180 days but before age 21, which of these driving times is prohibited?",
   options: [
@@ -619,7 +619,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "After 180 days until age 21: no driving Sunday through Thursday after 11 p.m., Monday through Friday before 5 a.m., or Saturday and Sunday between 1 a.m. and 5 a.m.",
-  ref: "Ch. 1, p. 9" },
+  ref: "Ch. 1, p. 10" },
 { cat: "Rules & Penalties",
   q: "Which of these is an exception to the probationary license time restrictions?",
   options: [
@@ -630,7 +630,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "The time restrictions do not apply for lawful employment, school-sanctioned activities, religious events, or when accompanied by a licensed individual 25+ or a spouse 21+.",
-  ref: "Ch. 1, p. 9" },
+  ref: "Ch. 1, p. 10" },
 { cat: "Rules & Penalties",
   q: "A probationary license holder may use a phone or texting device while driving only when?",
   options: [
