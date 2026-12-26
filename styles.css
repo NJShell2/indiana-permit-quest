@@ -129,8 +129,8 @@ body {
   .stats-row { grid-template-columns: repeat(2, 1fr); }
 }
 
-/* ---------- wordless sign figures ---------- */
+/* ---------- sign figures ---------- */
 .sign-fig { display: flex; justify-content: center; margin: 4px 0 16px; }
-.sign-fig svg { width: 150px; height: auto; max-height: 175px; filter: drop-shadow(0 3px 6px rgba(0,0,0,.35)); }
+.sign-fig svg, .sign-fig img { width: 150px; height: auto; max-height: 175px; filter: drop-shadow(0 3px 6px rgba(0,0,0,.35)); }
 .sign-fig.small { justify-content: flex-start; margin: 0 0 8px; }
-.sign-fig.small svg { width: 64px; filter: none; }
+.sign-fig.small svg, .sign-fig.small img { width: 64px; filter: none; }
