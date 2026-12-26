@@ -68,7 +68,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Drivers entering an interstate must yield the right of way to vehicles already on the interstate.",
-  ref: "Ch. 7, p. 49" },
+  ref: "Ch. 7, p. 46" },
 { cat: "Safe Driving",
   q: "You miss your exit on the interstate. What should you do?",
   options: [
@@ -79,7 +79,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "It is unsafe to back up on an interstate to reach a missed exit. If you miss an exit you must drive to the next exit.",
-  ref: "Ch. 7, p. 49" },
+  ref: "Ch. 7, p. 46" },
 { cat: "Safe Driving",
   q: "When may you make a U-turn by crossing an interstate median or crossover?",
   options: [
@@ -90,7 +90,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "It is illegal for any vehicle other than an emergency or highway maintenance vehicle to make a U-turn by crossing the median or crossover of an interstate.",
-  ref: "Ch. 7, p. 49" },
+  ref: "Ch. 7, p. 46" },
 { cat: "Safe Driving",
   q: "May you stop or park on an interstate shoulder to check your phone?",
   options: [
@@ -101,7 +101,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Except in an emergency or for a disabled vehicle, do not stop or park on the shoulder of an interstate.",
-  ref: "Ch. 7, p. 49" },
+  ref: "Ch. 7, p. 46" },
 { cat: "Safe Driving",
   q: "On a two-lane section of interstate, which lane must trucks use?",
   options: [
@@ -112,7 +112,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Trucks are restricted to the right lane on two-lane interstate sections, and to the right two lanes on interstates with three or more lanes in one direction.",
-  ref: "Ch. 7, p. 49" },
+  ref: "Ch. 7, p. 46" },
 /* ---------- WORK ZONES ---------- */
 { cat: "Safe Driving",
   q: "You see work zone signs ahead and traffic needs to merge. What does the manual recommend?",
@@ -124,7 +124,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Merge early: if merging at the first sight of signs, traffic will flow more smoothly.",
-  ref: "Ch. 7, p. 50" },
+  ref: "Ch. 7, p. 47" },
 { cat: "Safe Driving",
   q: "A flagger in a work zone extends a fluorescent orange/red flag horizontally into your lane. What must you do?",
   options: [
@@ -135,7 +135,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "You must stop when a flagger extends a flag horizontally into the line of traffic. On a signal paddle, stop or proceed slowly according to the STOP or SLOW message.",
-  ref: "Ch. 7, p. 50" },
+  ref: "Ch. 7, p. 47" },
 /* ---------- ROUNDABOUTS ---------- */
 { cat: "Safe Driving",
   q: "Inside a roundabout's circulatory roadway, what should you NOT do?",
@@ -159,7 +159,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "The average passenger car at 55 mph can stop in approximately 130 to 140 feet, about half a football field.",
-  ref: "Ch. 7, p. 42" },
+  ref: "Ch. 7, p. 50" },
 { cat: "Safe Driving",
   q: "A fully loaded tractor-trailer with hot brakes may need how far to stop from highway speed?",
   options: [
@@ -170,7 +170,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "A fully loaded tractor-trailer with hot brakes may take more than 400 feet to stop, more than a football field.",
-  ref: "Ch. 7, p. 42" },
+  ref: "Ch. 7, p. 50" },
 /* ---------- TIRES ---------- */
 { cat: "Safe Driving",
   q: "What should you compare your measured tire pressure against?",
@@ -182,7 +182,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Compare measured pressure to the sticker inside the driver's door jamb or the owner's manual, not the tire sidewall. Check all tires, including the spare, once a month or before a long trip, when cold.",
-  ref: "Ch. 7, p. 45" },
+  ref: "Ch. 7, p. 43" },
 { cat: "Safe Driving",
   q: "Using the penny test, when is your tire tread still legal and safe?",
   options: [
@@ -193,7 +193,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Place Lincoln's head into a tread groove at the lowest-tread point. Below that (approximately 1/16 of an inch), grip in adverse conditions is greatly reduced.",
-  ref: "Ch. 7, p. 45" },
+  ref: "Ch. 7, p. 43" },
 /* ---------- WEATHER ---------- */
 { cat: "Safe Driving",
   q: "What is hydroplaning?",
@@ -205,7 +205,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "When hydroplaning, a gust of wind, change of road level, or slight turn can cause loss of control.",
-  ref: "Ch. 7, p. 45" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "When must you use your headlights?",
   options: [
@@ -216,7 +216,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Headlights must be used between sunset and sunrise and at any other time visibility is less than 500 feet.",
-  ref: "Ch. 7, p. 46" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "When must you switch to lower headlight beams?",
   options: [
@@ -227,7 +227,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Lower headlight beams must be used when approaching within 500 feet of an oncoming vehicle or when following within 200 feet of the rear of another vehicle.",
-  ref: "Ch. 7, p. 46" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "You are driving in fog. How should you use your headlights?",
   options: [
@@ -238,7 +238,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "In fog, do not use high headlight beams. If visibility drops to near zero, carefully pull off the road as far as possible and stop.",
-  ref: "Ch. 7, p. 46" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "After driving through water puddles, what should you do?",
   options: [
@@ -249,7 +249,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "After driving through water puddles, test brakes by pumping them to dry them.",
-  ref: "Ch. 7, p. 46" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "Floodwater covers the road ahead and a barricade blocks the lane. What should you do?",
   options: [
@@ -260,7 +260,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Flash flood rules: do not drive around traffic barricades or past road-closed signs, and do not drive where water is over the road.",
-  ref: "Ch. 7, p. 47" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "Your car stalls in a flooded area. What should you do?",
   options: [
@@ -271,7 +271,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "If your car stalls in a flooded area, abandon it as soon as possible because floodwaters can rise rapidly.",
-  ref: "Ch. 7, p. 47" },
+  ref: "Ch. 7, p. 44" },
 { cat: "Safe Driving",
   q: "According to the manual, which roadway weather event causes the most deaths each year?",
   options: [
@@ -282,7 +282,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Flash flooding causes more deaths than any other roadway weather event each year.",
-  ref: "Ch. 7, p. 47" },
+  ref: "Ch. 7, p. 44" },
 /* ---------- NIGHT DRIVING ---------- */
 { cat: "Safe Driving",
   q: "At night, how can you avoid being blinded by oncoming headlights?",
@@ -294,7 +294,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "At night reduce normal speed, especially on unfamiliar roads. To avoid headlight glare, do not look directly into oncoming lights.",
-  ref: "Ch. 7, p. 47" },
+  ref: "Ch. 7, p. 44" },
 /* ---------- FATIGUE, DISTRACTION, AGGRESSION ---------- */
 { cat: "Safe Driving",
   q: "Going 18 hours without sleep leaves a driver about as impaired as a driver with what BAC?",
@@ -306,18 +306,18 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Going 18 hours without sleep leaves a driver equally impaired as a driver with a .08 BAC.",
-  ref: "Ch. 7, p. 47" },
+  ref: "Ch. 7, p. 45" },
 { cat: "Safe Driving",
   q: "About how many fatal crashes nationally involve a fatigued driver?",
   options: [
-    "An estimated 16.5 percent of all fatal crashes",
+    "An estimated 17.6 percent of all fatal crashes",
     "50 percent",
     "90 percent",
     "1 percent"
   ],
   answer: 0,
-  why: "Nationally an estimated 16.5 percent of all fatal crashes involve a fatigued driver.",
-  ref: "Ch. 7, p. 47" },
+  why: "Nationally an estimated 17.6 percent of all fatal motor vehicle crashes involved a fatigued driver.",
+  ref: "Ch. 7, p. 45" },
 { cat: "Safe Driving",
   q: "Which age group accounts for 64 percent of fatigue-related accidents?",
   options: [
@@ -328,7 +328,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Young adults age 16 to 29 account for 64 percent of fatigue-related accidents.",
-  ref: "Ch. 7, p. 47" },
+  ref: "Ch. 7, p. 45" },
 { cat: "Safe Driving",
   q: "Sending or reading a text takes your eyes off the road for about 5 seconds. At 55 mph, that is like what?",
   options: [
@@ -339,7 +339,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Texting is the most alarming distraction: sending or reading a text takes your eyes off the road for 5 seconds.",
-  ref: "Ch. 7, p. 48" },
+  ref: "Ch. 7, p. 45" },
 { cat: "Safe Driving",
   q: "Under Indiana law, aggressive driving means committing at least how many of the listed risky behaviors during one continuous episode of driving?",
   options: [
@@ -350,7 +350,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Examples include following too closely, unsafe vehicle operation, overtaking on the right by driving off the roadway, unsafe stopping or slowing, unnecessary sounding of the horn, failure to yield, failure to obey a traffic control device, driving at an unsafe speed, and repeatedly flashing headlights.",
-  ref: "Ch. 7, p. 48" },
+  ref: "Ch. 7, p. 46" },
 { cat: "Safe Driving",
   q: "About one-third of all Indiana traffic fatalities are caused by what the manual calls dangerous driving. What counts as dangerous driving?",
   options: [
@@ -361,7 +361,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Approximately one-third of all Indiana traffic fatalities occur due to dangerous driving: aggressive driving, disregarding a signal, or speeding.",
-  ref: "Ch. 7, p. 48" },
+  ref: "Ch. 7, p. 45" },
 /* ---------- RURAL ROADS ---------- */
 { cat: "Safe Driving",
   q: "Before approaching the crest of a steep hill, what should you do?",
@@ -373,7 +373,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Never attempt to pass when approaching a steep hill or crest.",
-  ref: "Ch. 7, p. 48" },
+  ref: "Ch. 7, p. 46" },
 { cat: "Safe Driving",
   q: "On a dirt road during a dry period, dust is reducing visibility. What should you do?",
   options: [
@@ -384,7 +384,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "On dirt roads in dry periods, dust can reduce visibility, so use low beam headlights to be more visible to other drivers.",
-  ref: "Ch. 7, p. 49" },
+  ref: "Ch. 7, p. 46" },
 /* ---------- SEAT BELTS AND CHILD RESTRAINTS ---------- */
 { cat: "Safe Driving",
   q: "Who must wear a seat belt in Indiana?",
@@ -396,7 +396,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Indiana law requires a driver and all passengers to use seat belts at all times when a vehicle is in operation. Operators of buses must also use a seat belt.",
-  ref: "Ch. 7, p. 56" },
+  ref: "Ch. 7, p. 55" },
 { cat: "Safe Driving",
   q: "Your car has air bags. Do you still need your seat belt?",
   options: [
@@ -407,7 +407,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "A seat belt must be used even in a vehicle with air bags. Air bags are designed to work in tandem with seat belts.",
-  ref: "Ch. 7, p. 56" },
+  ref: "Ch. 7, p. 55" },
 { cat: "Safe Driving",
   q: "For drivers and front-seat passengers, worn seat belts increase the chance of survival by how much?",
   options: [
@@ -418,7 +418,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Worn seat belts for drivers and front-seat passengers increase the chance of survival by 45 percent and cut the risk of serious injury by 50 percent.",
-  ref: "Ch. 7, p. 56" },
+  ref: "Ch. 7, p. 55" },
 { cat: "Safe Driving",
   q: "What is the correct seating position for the driver?",
   options: [
@@ -429,7 +429,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Everyone should wear belts low on the hips and flat across the collarbone.",
-  ref: "Ch. 7, p. 56" },
+  ref: "Ch. 7, p. 55" },
 { cat: "Safe Driving",
   q: "Children younger than what age must be properly secured in a child restraint system?",
   options: [
@@ -463,7 +463,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Facing downhill, turn wheels toward the curb. Facing uphill, turn wheels away from the curb. With no curb, turn wheels away from the street.",
-  ref: "Ch. 7, p. 55" },
+  ref: "Ch. 7, p. 54" },
 { cat: "Safe Driving",
   q: "Which of these is a place where parking is prohibited?",
   options: [
@@ -474,7 +474,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Parking is also prohibited on highways (unless indicated), within intersections, on crosswalks, on sidewalks, in front of driveways, on bridges, elevated structures, or in tunnels, next to yellow curbs, beside another parked vehicle, and in disability spots without a valid placard.",
-  ref: "Ch. 7, p. 55" },
+  ref: "Ch. 7, p. 54" },
 { cat: "Safe Driving",
   q: "Even with a valid disability placard, you may NOT park where?",
   options: [
@@ -496,7 +496,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "To reverse, turn your body to the right to look through the back window and never use only the rearview mirror. Never back into an intersection to turn around.",
-  ref: "Ch. 7, p. 55" },
+  ref: "Ch. 7, p. 54" },
 /* ---------- WARNING DEVICES FOR DISABLED VEHICLES ---------- */
 { cat: "Safe Driving",
   q: "Your car is disabled on a divided highway at night when headlights are required. Where do you place warning devices?",
@@ -540,6 +540,6 @@ QUESTIONS = QUESTIONS.concat([
     "One reflective triangle"
   ],
   answer: 0,
-  why: "On a divided highway, the device placed toward approaching traffic must be 200 feet from the vehicle.",
+  why: "A driver of a truck, bus, or tractor-trailer that is disabled on a traveled roadway or its shoulder must display three bi-directional emergency reflective triangles, or at least six fuses or three liquid-burning flares.",
   ref: "Ch. 7, p. 57" }
 ]);
