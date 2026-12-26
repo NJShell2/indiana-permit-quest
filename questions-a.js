@@ -22,7 +22,7 @@ QUESTIONS = QUESTIONS.concat([
     "Upcoming road conditions and hazards"
   ],
   answer: 3,
-  why: "Diamond-shaped signs warn of upcoming road conditions and hazards, such as Divided Highway Ends.",
+  why: "Diamond-shaped signs warn of upcoming road conditions and hazards, such as Stop Ahead.",
   ref: "Ch. 6, p. 28" },
 { cat: "Signs & Signals",
   q: "A five-sided traffic sign warns you of what?",
@@ -56,7 +56,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "The slow-moving vehicle emblem has an orange fluorescent center and red reflective borders and marks a vehicle that cannot exceed 25 miles per hour.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 30" },
 { cat: "Signs & Signals",
   q: "You approach a railroad crossing marked by a crossbuck displayed alone, with no train in sight. What should you do?",
   options: [
@@ -67,7 +67,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A crossbuck displayed alone should be treated as a yield sign. The decision to stop or cross is yours, but you must stop if a train is approaching.",
-  ref: "Ch. 6, p. 29" },
+  ref: "Ch. 7, p. 48" },
 { cat: "Signs & Signals",
   q: "A railroad crossing has a crossbuck displayed with a stop sign. What must you do?",
   options: [
@@ -78,7 +78,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "A crossbuck displayed with a stop sign means you must come to a complete stop and proceed only after making certain a train is not approaching.",
-  ref: "Ch. 6, p. 29" },
+  ref: "Ch. 7, p. 48" },
 { cat: "Signs & Signals",
   q: "The light turns steady yellow as you approach the intersection. What does it mean?",
   options: [
@@ -89,7 +89,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A steady yellow light means your right of way is ending. If you are too close to stop safely, you may complete your movement through the intersection.",
-  ref: "Ch. 6, p. 30" },
+  ref: "Ch. 6, p. 33" },
 { cat: "Signs & Signals",
   q: "You face a green arrow displayed with a red light. What may you do?",
   options: [
@@ -100,7 +100,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A green arrow displayed with a red or green light gives the right of way to turn through the intersection, as long as it is clear.",
-  ref: "Ch. 6, p. 30" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "You want to turn left at a green light with no arrow. What is the rule?",
   options: [
@@ -111,7 +111,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Facing a green light without an arrow, you may turn but must yield to all oncoming traffic. Only one vehicle at a time may move into the intersection to turn left.",
-  ref: "Ch. 6, p. 30" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "You face a yellow flashing arrow for your left turn. What does it mean?",
   options: [
@@ -122,7 +122,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A yellow flashing arrow for a turning movement means you may turn only after yielding the right of way to pedestrians and oncoming traffic.",
-  ref: "Ch. 6, p. 30" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "You want to turn right on a red light where it is permitted. What must you do first?",
   options: [
@@ -133,7 +133,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "A right turn on red requires a full stop, a clear path, no No Turn on Red sign, and the correct lane.",
-  ref: "Ch. 6, p. 30" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "A left turn on red is legal only in which situation?",
   options: [
@@ -144,7 +144,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A left turn on red is permitted only when turning from a one-way street onto a one-way street, and it still requires a full stop, a clear path, no No Turn on Red sign, and the correct lanes.",
-  ref: "Ch. 6, p. 31" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "You approach an intersection with a yellow flashing light and no arrow. What should you do?",
   options: [
@@ -155,7 +155,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "A yellow flashing light without an arrow means slow down and use caution. If turning left, yield to oncoming traffic and pedestrians.",
-  ref: "Ch. 6, p. 31" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "A red flashing light at an intersection means what?",
   options: [
@@ -166,7 +166,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "A red flashing light at an intersection is equivalent to a stop sign. Come to a complete stop before proceeding with caution.",
-  ref: "Ch. 6, p. 31" },
+  ref: "Ch. 6, p. 34" },
 { cat: "Signs & Signals",
   q: "You approach a red light and there is no white stop line painted. Where do you stop?",
   options: [
@@ -177,7 +177,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Approaching a red light or stop sign, you must stop at the solid white stop line. With no stop line, stop perpendicular to the stop sign or before the crosswalk; with no crosswalk, stop before entering the intersection.",
-  ref: "Ch. 6, p. 31" },
+  ref: "Ch. 6, p. 35" },
 { cat: "Signs & Signals",
   q: "A motorcyclist is stuck at a red light that will not change. When may the rider legally proceed through the steady red light?",
   options: [
@@ -188,7 +188,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Motorcycles, motor driven cycles, and bicycles stuck at a red light may proceed through a steady red light after a complete stop of at least two minutes with due caution. This rule does not apply to autocycles.",
-  ref: "Ch. 6, p. 31" },
+  ref: "Ch. 6, p. 35" },
 { cat: "Signs & Signals",
   q: "What does a yield sign require you to do?",
   options: [
@@ -199,7 +199,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A vehicle with the right of way should not have to brake to avoid you.",
-  ref: "Ch. 6, p. 32" },
+  ref: "Ch. 6, p. 35" },
 { cat: "Signs & Signals",
   q: "The traffic signal at an intersection is completely dead. What should you do?",
   options: [
@@ -210,7 +210,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "At a non-operating signal, stop first, then proceed with caution only after yielding to cross-traffic already in the intersection, any vehicle that stopped before you, any same-time vehicle to your right, and any pedestrians.",
-  ref: "Ch. 6, p. 32" },
+  ref: "Ch. 6, p. 35" },
 { cat: "Signs & Signals",
   q: "Before entering a street from an alley or driveway, what must you do?",
   options: [
@@ -221,7 +221,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "Before entering a street from an alley or driveway, stop and yield the right of way to other vehicles.",
-  ref: "Ch. 6, p. 32" },
+  ref: "Ch. 6, p. 35" },
 { cat: "Signs & Signals",
   q: "At a crosswalk, the pedestrian signal is flashing DON'T WALK (raised hand). What does the flashing mean?",
   options: [
@@ -232,7 +232,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "Pedestrian signals show WALK or a walking person when it is safe to cross and DON'T WALK or a raised hand when it is not. The words or symbols flash when the safe crossing time is ending.",
-  ref: "Ch. 6, p. 32" },
+  ref: "Ch. 6, p. 36" },
 { cat: "Signs & Signals",
   q: "A pedestrian hybrid beacon at a midblock crosswalk shows two steady red lights. What does that mean for you?",
   options: [
@@ -243,7 +243,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "The beacon is dark until a pedestrian activates it. The sequence is flashing yellow (drivers clear the crossing), steady yellow (right of way ending), two steady red lights (pedestrian crossing), then the two red lights flash (drivers may proceed if the crossing is clear), then dark again.",
-  ref: "Ch. 6, p. 33" },
+  ref: "Ch. 6, p. 36" },
 { cat: "Signs & Signals",
   q: "A police officer at an intersection is waving traffic through a red light. What should you do?",
   options: [
@@ -254,7 +254,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 3,
   why: "A law enforcement officer's command at an intersection overrides a traffic signal or sign and must be obeyed.",
-  ref: "Ch. 6, p. 33" },
+  ref: "Ch. 7, p. 53" },
 { cat: "Signs & Signals",
   q: "A funeral procession is crossing an intersection against a red light. Who has the right of way?",
   options: [
@@ -265,7 +265,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Official processions, such as a funeral procession, have the right of way regardless of what a traffic signal indicates.",
-  ref: "Ch. 6, p. 33" },
+  ref: "Ch. 7, p. 53" },
 { cat: "Signs & Signals",
   q: "What do yellow lane markings separate, and what do the line types mean?",
   options: [
@@ -321,5 +321,5 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "On rural interstates, passenger vehicles may not exceed 70 mph, but trucks with a declared gross weight over 26,000 pounds may not exceed 65 mph.",
-  ref: "Ch. 7, p. 41" }
+  ref: "Ch. 7, p. 40" }
 ]);
