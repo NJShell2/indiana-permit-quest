@@ -1,9 +1,10 @@
-/* Indiana Permit Quest: question bank, part 6 (wordless sign pictures)
- * Appended to QUESTIONS from questions-d.js. Each question shows the sign
- * exactly as it appears on the knowledge test: shape, color, and symbol,
- * with no English words on the sign. Format matches the original bank. */
+/* Indiana Permit Quest: question bank, part 6 (sign pictures)
+ * Appended to QUESTIONS from questions-d.js. Each question shows a real
+ * MUTCD sign picture (public-domain artwork from Wikimedia Commons),
+ * exactly as it appears on the road, words and numbers included.
+ * Format matches the original bank. */
 QUESTIONS = QUESTIONS.concat([
-/* ---------- SIGN PICTURES (wordless signs, as on the test) ---------- */
+/* ---------- SIGN PICTURES (real sign pictures) ---------- */
 { cat: "Sign Pictures", sign: "stop",
   q: "This sign appears at an intersection. What must you do?",
   options: [
@@ -36,7 +37,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "The red circle with a white horizontal bar is the Do Not Enter sign. Red signs convey regulations requiring immediate action, and this one means do not drive past it.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 27" },
 { cat: "Sign Pictures", sign: "no-u-turn",
   q: "This sign shows a U-turn arrow with a red slash. What does it prohibit?",
   options: [
@@ -47,7 +48,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "A white regulatory sign shows rules drivers must obey; the U-turn arrow inside the red prohibition circle means U-turns are not allowed here.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 27" },
 { cat: "Sign Pictures", sign: "no-left-turn",
   q: "This sign shows a left arrow with a red slash. What does it prohibit?",
   options: [
@@ -58,7 +59,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "A white regulatory sign shows rules drivers must obey; the left arrow inside the red prohibition circle means left turns are not allowed here.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 27" },
 { cat: "Sign Pictures", sign: "no-right-turn",
   q: "This sign shows a right arrow with a red slash. What does it prohibit?",
   options: [
@@ -69,7 +70,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 2,
   why: "A white regulatory sign shows rules drivers must obey; the right arrow inside the red prohibition circle means right turns are not allowed here.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 27" },
 { cat: "Sign Pictures", sign: "one-way",
   q: "What does this sign tell you about the street?",
   options: [
@@ -80,7 +81,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "A one-way sign means all traffic on the street flows in the direction the arrow points.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 31" },
 { cat: "Sign Pictures", sign: "speed-limit-55",
   q: "What does the number on this sign mean?",
   options: [
@@ -91,7 +92,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "White signs display traffic regulations drivers must obey, such as speed limits. The number is the maximum speed allowed.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 27" },
 { cat: "Sign Pictures", sign: "railroad-ahead",
   q: "What is this round sign warning you about?",
   options: [
@@ -157,7 +158,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Yellow signs prepare drivers for road conditions and hazards ahead. This symbol marks pavement that becomes slippery when wet.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 27" },
 { cat: "Sign Pictures", sign: "bicycle",
   q: "This sign shows a bicycle symbol. What is it telling you?",
   options: [
@@ -168,7 +169,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 1,
   why: "Warning signs alert drivers to conditions ahead. This symbol means bicyclists may be crossing or sharing the road, so share the road with them.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 29" },
 { cat: "Sign Pictures", sign: "pedestrian",
   q: "This sign shows a walking person. What does it mean?",
   options: [
@@ -179,7 +180,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Warning signs alert drivers to conditions ahead. This symbol means pedestrians may be crossing, so slow down and be ready to yield.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 29" },
 { cat: "Sign Pictures", sign: "stop-ahead",
   q: "This diamond sign shows a small stop sign inside it. What does it tell you?",
   options: [
@@ -203,7 +204,7 @@ QUESTIONS = QUESTIONS.concat([
   why: "Diamond-shaped signs warn of upcoming road conditions and hazards. The traffic light symbol means a signalized intersection is ahead.",
   ref: "Ch. 6, p. 28" },
 { cat: "Sign Pictures", sign: "narrow-bridge",
-  q: "This sign shows the road getting narrower. What does it mean?",
+  q: "This sign reads NARROW BRIDGE. What does it mean?",
   options: [
     "The road narrows ahead, such as at a narrow bridge",
     "A tunnel is ahead",
@@ -211,8 +212,8 @@ QUESTIONS = QUESTIONS.concat([
     "No trucks are allowed"
   ],
   answer: 0,
-  why: "Diamond-shaped signs warn of upcoming road conditions and hazards. The narrowing lines mean the roadway gets narrower ahead.",
-  ref: "Ch. 6, p. 28" },
+  why: "Diamond-shaped signs warn of upcoming road conditions and hazards. This sign warns that the bridge ahead is narrower than the road, so slow down and stay in your lane.",
+  ref: "Ch. 6, p. 29" },
 { cat: "Sign Pictures", sign: "divided-highway-begins",
   q: "What is this sign telling you?",
   options: [
@@ -256,7 +257,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "Crossbucks mark the location of the tracks. A crossbuck displayed alone should be treated as a yield sign: the decision to stop or cross is yours, but you must stop if a train is approaching.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 7, p. 48" },
 { cat: "Sign Pictures", sign: "slow-moving-vehicle",
   q: "This orange triangle emblem is on the back of a vehicle ahead of you. What does it mean?",
   options: [
@@ -267,7 +268,7 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "A slow-moving vehicle emblem has an orange fluorescent center and red reflective borders and indicates a slow-moving vehicle which cannot exceed 25 miles per hour.",
-  ref: "Ch. 6, p. 28" },
+  ref: "Ch. 6, p. 30" },
 { cat: "Sign Pictures", sign: "interstate-shield",
   q: "This shield shape identifies which kind of highway?",
   options: [
@@ -278,5 +279,5 @@ QUESTIONS = QUESTIONS.concat([
   ],
   answer: 0,
   why: "The red, white, and blue shield is the route marker for the Interstate highway system.",
-  ref: "Ch. 6, p. 28" }
+  ref: "Ch. 6, p. 32" }
 ]);
